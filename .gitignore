@@ -1,0 +1,15 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw data and exported outputs (keep repo lightweight)
+data/raw/*.csv
+output/*.csv
+
+# Environment variables & secrets
+.env
+
+# macOS system files
+.DS_Store
